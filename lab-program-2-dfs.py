@@ -14,5 +14,5 @@ def dfs(graph,reward,start):
     return total
 graph = {"A":["B","C"],"B":["D"],"C":[],"D":[]}
 reward ={"A":0,"B":5,"C":3,"D":10}
-print("Total rewards collected",dfs(graph,reward,"B"))
+print("Total rewards collected",dfs(graph,reward,"A"))
     
